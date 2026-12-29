@@ -192,7 +192,7 @@ open class PieFetchButton(context: Context, attributeSet: AttributeSet) :
                 } else {
                     // Otherwise just start a download instantly
                     removeKey(KEY_RESUME_PACKAGES, card.id.toString())
-                    callback(DownloadClickEvent(DOWNLOAD_ACTION_DOWNLOAD, card))
+                    callback(DownloadClickEvent(DOWNLOAD_ACTION_LONG_CLICK, card))
                 }
             } else {
                 val list = arrayListOf(
