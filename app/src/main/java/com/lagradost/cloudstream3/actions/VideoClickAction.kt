@@ -64,7 +64,7 @@ object VideoClickActionHolder {
          * Stars: 4.1k
          * Date: Jul 2, 2012
          */
-        VlcPackage,
+        VlcPackage,OneDMPlusPackage(),
         /**
          * Source: https://github.com/mpv-android/mpv-android/
          * Stars: 3.7k
