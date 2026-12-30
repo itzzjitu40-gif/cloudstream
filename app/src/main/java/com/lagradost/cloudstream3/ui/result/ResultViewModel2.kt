@@ -1488,33 +1488,19 @@ class ResultViewModel2 : ViewModel() {
                 )
             }
 
-            ACTION_DOWNLOAD_MIRROR -> {
-                val response = currentResponse ?: return
-                acquireSingleLink(
-                    click.data,
-                    LOADTYPE_INAPP_DOWNLOAD,
-                    txt(R.string.episode_action_download_mirror)
-                ) { (result, index) ->
-                    DownloadQueueManager.addToQueue(
-                        DownloadObjects.DownloadQueueItem(
-                            click.data,
-                            response.isMovie(),
-                            response.name,
-                            response.type,
-                            response.posterUrl,
-                            response.apiName,
-                            response.getId(),
-                            response.url,
-                            listOf(result.links[index]),
-                            result.subs,
-                        ).toWrapper()
-                    )
-                    showToast(
-                        R.string.download_started,
-                        Toast.LENGTH_SHORT
-                    )
-                }
-            }
+                     ACTION_DOWNLOAD_MIRROR -> {
+             acquireSingleLink(
+                 click.data,
+                 LOADTYPE_INAPP_DOWNLOAD,
+                 txt(R.string.episode_action_download_mirror)
+             ) { (result, index) ->
+                 ioSafe {
+                     activity?.let { act ->
+                         OneDMPlusPackage().runAction(act, click.data, result, index)
+                     }
+                 }
+             }
+                     }
 
             ACTION_RELOAD_EPISODE -> {
                 ioSafe {
