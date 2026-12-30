@@ -26,6 +26,7 @@ import com.lagradost.cloudstream3.actions.temp.MpvYTDLPackage
 import com.lagradost.cloudstream3.actions.temp.NextPlayerPackage
 import com.lagradost.cloudstream3.actions.temp.NovaPlayer
 import com.lagradost.cloudstream3.actions.temp.OnlyPlayer
+import com.lagradost.cloudstream3.actions.temp.OneDMPlusPackage
 import com.lagradost.cloudstream3.actions.temp.PlayInBrowserAction
 import com.lagradost.cloudstream3.actions.temp.PlayMirrorAction
 import com.lagradost.cloudstream3.actions.temp.ViewM3U8Action
