@@ -62,7 +62,9 @@
         
         <!-- Torrent clients -->
         <package android:name="org.proninyaroslav.libretorrent" />
-        <package android:name="com.biglybt.android.client" />
+        <package android:name="com.biglybt.android.client" /> 
+        <package android:name="idm.internet.download.manager.plus" />
+        
     </queries>
 
     <!-- Fixes android tv fuckery -->
